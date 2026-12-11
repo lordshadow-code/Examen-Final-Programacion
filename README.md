@@ -228,4 +228,5 @@ Mediante Java y Java Swing se desarrolló una aplicación de escritorio que perm
 Además, el proyecto permitió aplicar conocimientos de programación orientada a objetos, estructuras de datos, interfaces gráficas, almacenamiento de información y manejo de excepciones.
 
 De esta manera, se obtiene una herramienta que facilita las operaciones básicas de una cafetería y demuestra la aplicación práctica de los conocimientos adquiridos durante el desarrollo de la asignatura de Programación.
->>>>>>> d0f31b30b7228dc0863fd7ad3a7509725b741820
+
+ ## UML ![uml](image-1.png)

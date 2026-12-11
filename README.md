@@ -1,5 +1,4 @@
 # Examen-Final-Programacion
-<<<<<<< HEAD
 
 ## Estructura del proyecto
 
